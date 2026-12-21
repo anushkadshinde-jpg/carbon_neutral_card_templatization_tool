@@ -87,14 +87,14 @@ No bleed, trim box or safe zone: the file is the finished strip.
 |---|---|
 | `assets/carbon-neutral/cover.png` | Front panel 1 (cover). |
 | `assets/carbon-neutral/info.png` | Front panel 8 (info text with the empty QR square). |
-| `assets/carbon-neutral/species/*.png` | The species cards, 1500 × 2100 px (about 5 : 7). |
-| `assets/carbon-neutral/species/manifest.json` | List of species: `id`, `name`, `local`, `botanical`, `frame`, `file`. |
+| `assets/carbon-neutral/species/*.png`, `*.jpg` | The species cards, about 1800 × 2456 px (portrait, close to 5 : 7; each is fitted inside its panel). |
+| `assets/carbon-neutral/species/manifest.json` | List of species: `id`, `name`, `local`, `botanical`, `file` (older entries also have `frame`, the Figma frame number). Keep an existing `id` when replacing artwork so saved slot choices still point to it. |
 
 **To add a species permanently:** drop the PNG in `assets/carbon-neutral/species/` and add a line to `manifest.json`. In the browser, **Species library → Add species** adds one for that computer only (stored in the browser, never uploaded).
 
 **To replace the cover or info panel** with a higher-resolution file, overwrite the PNG with one of the same layout (2.5 × 3.5 in, about 5 : 7). If the QR square moves, update `QR_FRAC` at the top of `js/carbon.js` (it is the square's position as a fraction of the PNG). The brown used for the QR is sampled from the info panel text (`INK_AREA`). The supplied panels are 544 × 761 px (about 218 PPI), so they are enlarged at 300 DPI; send larger files when you have them.
 
-The back is cream with the 8 species. Where a species existed in two versions, only the latest is listed (the older files are kept in `assets/carbon-neutral/species/_unused/`).
+The back is cream with the 8 species. Only the latest illustration of each species is kept; older versions are in the git history.
 
 ## Developer notes
 
