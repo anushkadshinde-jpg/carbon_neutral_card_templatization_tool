@@ -5,7 +5,10 @@
   "local": "कांचन",
   "botanical": "Bauhinia variegata",
   "frame": 29,
-  "file": "kanchan.png"
+  "file": "kanchan.png",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/kanchan.jpg"
  },
  {
   "id": "frame-30",
@@ -13,7 +16,10 @@
   "local": "जांभूळ",
   "botanical": "Syzygium cumini",
   "frame": 30,
-  "file": "jambhul.png"
+  "file": "jambhul.png",
+  "w": 1800,
+  "h": 2460,
+  "thumb": "thumbs/jambhul.jpg"
  },
  {
   "id": "frame-31",
@@ -21,7 +27,10 @@
   "local": "आंबा",
   "botanical": "Mangifera indica",
   "frame": 31,
-  "file": "aamba.png"
+  "file": "aamba.png",
+  "w": 1800,
+  "h": 2455,
+  "thumb": "thumbs/aamba.jpg"
  },
  {
   "id": "frame-34",
@@ -29,7 +38,10 @@
   "local": "सीताफळ",
   "botanical": "Annona squamosa",
   "frame": 34,
-  "file": "sitaphal.png"
+  "file": "sitaphal.png",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/sitaphal.jpg"
  },
  {
   "id": "frame-35",
@@ -37,7 +49,10 @@
   "local": "करंज",
   "botanical": "Millettia pinnata",
   "frame": 35,
-  "file": "karanj.png"
+  "file": "karanj.png",
+  "w": 1784,
+  "h": 2456,
+  "thumb": "thumbs/karanj.jpg"
  },
  {
   "id": "frame-36",
@@ -45,7 +60,10 @@
   "local": "कडुलिंब",
   "botanical": "Azadirachta indica",
   "frame": 36,
-  "file": "kadulimba.png"
+  "file": "kadulimba.png",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/kadulimba.jpg"
  },
  {
   "id": "frame-37",
@@ -53,7 +71,10 @@
   "local": "आवळा",
   "botanical": "Phyllanthus emblica",
   "frame": 37,
-  "file": "awala.png"
+  "file": "awala.png",
+  "w": 1800,
+  "h": 2455,
+  "thumb": "thumbs/awala.jpg"
  },
  {
   "id": "frame-38",
@@ -61,7 +82,10 @@
   "local": "कवठ",
   "botanical": "Limonia acidissima",
   "frame": 38,
-  "file": "kawath.png"
+  "file": "kawath.png",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/kawath.jpg"
  },
  {
   "id": "frame-39",
@@ -69,7 +93,10 @@
   "local": "फणस",
   "botanical": "Artocarpus heterophyllus",
   "frame": 39,
-  "file": "phanas.png"
+  "file": "phanas.png",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/phanas.jpg"
  },
  {
   "id": "frame-40",
@@ -77,7 +104,10 @@
   "local": "दांडूस",
   "botanical": "Dalbergia lanceolaria",
   "frame": 40,
-  "file": "dandus.png"
+  "file": "dandus.png",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/dandus.jpg"
  },
  {
   "id": "frame-45",
@@ -85,7 +115,10 @@
   "local": "बेहडा",
   "botanical": "Terminalia bellirica",
   "frame": 45,
-  "file": "behada.png"
+  "file": "behada.png",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/behada.jpg"
  },
  {
   "id": "frame-132",
@@ -93,7 +126,10 @@
   "local": "अंजन",
   "botanical": "Hardwickia binata",
   "frame": 132,
-  "file": "frame-132-anjan.png"
+  "file": "frame-132-anjan.png",
+  "w": 1312,
+  "h": 1836,
+  "thumb": "thumbs/frame-132-anjan.jpg"
  },
  {
   "id": "frame-133",
@@ -101,7 +137,10 @@
   "local": "बोर",
   "botanical": "Ziziphus mauritiana",
   "frame": 133,
-  "file": "frame-133-bor.png"
+  "file": "frame-133-bor.png",
+  "w": 1312,
+  "h": 1837,
+  "thumb": "thumbs/frame-133-bor.jpg"
  },
  {
   "id": "frame-134",
@@ -109,7 +148,10 @@
   "local": "पिंपळ",
   "botanical": "Ficus religiosa",
   "frame": 134,
-  "file": "frame-134-pimpal.png"
+  "file": "frame-134-pimpal.png",
+  "w": 1292,
+  "h": 1809,
+  "thumb": "thumbs/frame-134-pimpal.jpg"
  },
  {
   "id": "frame-135",
@@ -117,7 +159,10 @@
   "local": "चिंच",
   "botanical": "Tamarindus indica",
   "frame": 135,
-  "file": "chinch.png"
+  "file": "chinch.png",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/chinch.jpg"
  },
  {
   "id": "frame-136",
@@ -125,62 +170,89 @@
   "local": "पांगारा",
   "botanical": "Erythrina subcurosa",
   "frame": 136,
-  "file": "pangara.png"
+  "file": "pangara.png",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/pangara.jpg"
  },
  {
   "id": "arjun",
   "name": "Arjun",
   "local": "अर्जुन",
   "botanical": "Terminalia arjuna",
-  "file": "arjun.jpg"
+  "file": "arjun.jpg",
+  "w": 1801,
+  "h": 2456,
+  "thumb": "thumbs/arjun.jpg"
  },
  {
   "id": "bhend",
   "name": "Bhend",
   "local": "भेंड",
   "botanical": "Thespesia populnea",
-  "file": "bhend.jpg"
+  "file": "bhend.jpg",
+  "w": 1801,
+  "h": 2456,
+  "thumb": "thumbs/bhend.jpg"
  },
  {
   "id": "shisav",
   "name": "Shisav",
   "local": "शिसव",
   "botanical": "Dalbergia latifolia",
-  "file": "shisav.png"
+  "file": "shisav.png",
+  "w": 892,
+  "h": 1255,
+  "thumb": "thumbs/shisav.jpg"
  },
  {
   "id": "bibba",
   "name": "Bibba",
   "local": "बिब्बा",
   "botanical": "Semecarpus anacardium",
-  "file": "bibba.png"
+  "file": "bibba.png",
+  "w": 1800,
+  "h": 2455,
+  "thumb": "thumbs/bibba.jpg"
  },
  {
   "id": "kadhipatta",
   "name": "Kadhipatta",
   "local": "कढीपत्ता",
   "botanical": "Murraya koenigii",
-  "file": "kadhipatta.jpg"
+  "file": "kadhipatta.jpg",
+  "w": 1801,
+  "h": 2456,
+  "thumb": "thumbs/kadhipatta.jpg"
  },
  {
   "id": "moha",
   "name": "Moha",
   "local": "मोह",
   "botanical": "Madhuca longifolia",
-  "file": "moha.jpg"
+  "file": "moha.jpg",
+  "w": 1800,
+  "h": 2456,
+  "thumb": "thumbs/moha.jpg"
  },
  {
   "id": "palas",
   "name": "Palas",
   "local": "पळस",
   "botanical": "Butea monosperma",
-  "file": "palas.jpg"
+  "file": "palas.jpg",
+  "w": 1801,
+  "h": 2456,
+  "thumb": "thumbs/palas.jpg"
  },
  {
   "id": "umber",
   "name": "Umber",
   "local": "उंबर",
   "botanical": "Ficus racemosa",
-  "file": "umber.jpg"
+  "file": "umber.jpg",
+  "w": 1801,
+  "h": 2456,
+  "thumb": "thumbs/umber.jpg"
  }
 ]

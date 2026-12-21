@@ -88,9 +88,9 @@ No bleed, trim box or safe zone: the file is the finished strip.
 | `assets/carbon-neutral/cover.png` | Front panel 1 (cover). |
 | `assets/carbon-neutral/info.png` | Front panel 8 (info text with the empty QR square). |
 | `assets/carbon-neutral/species/*.png`, `*.jpg` | The species cards, about 1800 × 2456 px (portrait, close to 5 : 7; each is fitted inside its panel). |
-| `assets/carbon-neutral/species/manifest.json` | List of species: `id`, `name`, `local`, `botanical`, `file` (older entries also have `frame`, the Figma frame number). Keep an existing `id` when replacing artwork so saved slot choices still point to it. |
+| `assets/carbon-neutral/species/manifest.json` | List of species: `id`, `name`, `local`, `botanical`, `file`, `w` × `h` (pixel size), `thumb` (small preview in `species/thumbs/`, about 360 px wide). Older entries also have `frame`, the Figma frame number. The library and picker show only the thumbnails; the full artwork downloads when a species is placed in a slot. Keep an existing `id` when replacing artwork so saved slot choices still point to it. |
 
-**To add a species permanently:** drop the PNG in `assets/carbon-neutral/species/` and add a line to `manifest.json`. In the browser, **Species library → Add species** adds one for that computer only (stored in the browser, never uploaded).
+**To add a species permanently:** drop the PNG or JPG in `assets/carbon-neutral/species/`, save a ~360 px wide JPG copy in `species/thumbs/`, and add a line to `manifest.json` with its `w`, `h` and `thumb`. (Without `w`/`h` it still works, but the full image then has to download before the library appears.) In the browser, **Species library → Add species** adds one for that computer only (stored in the browser, never uploaded).
 
 **To replace the cover or info panel** with a higher-resolution file, overwrite the PNG with one of the same layout (2.5 × 3.5 in, about 5 : 7). If the QR square moves, update `QR_FRAC` at the top of `js/carbon.js` (it is the square's position as a fraction of the PNG). The brown used for the QR is sampled from the info panel text (`INK_AREA`). The supplied panels are 544 × 761 px (about 218 PPI), so they are enlarged at 300 DPI; send larger files when you have them.
 

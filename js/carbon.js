@@ -84,7 +84,8 @@ function speciesImg(sp) {
   }
   return e;
 }
-const thumbUrl = (sp) => speciesImg(sp).url;
+// Library, picker and slot rows show the small thumbnail when there is one, so the full artwork only downloads for the preview and export.
+const thumbUrl = (sp) => sp.thumbUrl || speciesImg(sp).url;
 function drawPanel(ctx, img, px, W, H) {
   const sx = img.width * EDGE, sy = img.height * EDGE;
   ctx.drawImage(img, sx, sy, img.width - 2 * sx, img.height - 2 * sy, px, 0, W, H);
@@ -631,8 +632,10 @@ async function boot() {
   let builtin = INL ? INL.species : [];
   if (!INL) { try { builtin = await (await fetch(ASSETS + 'species/manifest.json')).json(); } catch (e) { /* opened from file:// */ } }
   const loaded = await Promise.all(builtin.map(async (m) => {
-    const url = m.url || ASSETS + 'species/' + m.file;
-    try { const im = await loadImg(url); return { ...m, url, builtin: true, w: im.naturalWidth, h: im.naturalHeight }; } catch (e) { return null; }
+    const url = m.url || ASSETS + 'species/' + m.file, thumbUrl = m.thumb && !m.url ? ASSETS + 'species/' + m.thumb : null;
+    // manifest.json lists each card's pixel size, so the species can be listed right away without downloading the full artwork
+    if (m.w && m.h) return { ...m, url, thumbUrl, builtin: true };
+    try { const im = await loadImg(url); return { ...m, url, thumbUrl, builtin: true, w: im.naturalWidth, h: im.naturalHeight }; } catch (e) { return null; }
   }));
   S.species = [...loaded.filter(Boolean), ...(await store.all())];
   if (!builtin.length) $('#cn-libnote').textContent = 'The included species could not be loaded. Serve this folder over HTTP (see README).';
